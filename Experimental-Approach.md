@@ -109,3 +109,9 @@ The results of the data analysis will be interpreted to provide meaningful concl
 Conducting this experiment to evaluate the keycube's effectiveness in preventing Shoulder Surfing Attacks (SSA) demonstrates a rigorous and informative process. The various stages of the experimentation aim to collect significant data and gain valuable insights into the use of the keycube in simulated scenarios.
 
 The experimental approach undertaken to evaluate the keycube in preventing SSA is an important step in understanding this innovative technology. The lessons learned and the results obtained will serve as a solid foundation for future studies and contribute to advancing data security in an ever-evolving digital world.
+
+### References
+
+1. [Comité d’éthique de la recherche de l’Université du Québec à Chicoutimi (CER-UQAC)](https://recherche.uqac.ca/cer/)
+2. [EPTC2](http://eptc2fer.ca)
+3. [Nagano UQAC](https://nagano.uqac.ca/login)
