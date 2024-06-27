@@ -14,30 +14,34 @@ Each indicator was chosen considering the current and future needs of the study.
 
 During the first part of the calculation, we determined the positions of the viewpoints based on the center of the cube. We generated a sufficient number of viewpoints to ensure the precision of the results. The viewpoints were generated in steps of 5 degrees, ensuring a comprehensive coverage around the keycube.
 
-The coordinates of each viewpoint \((x, y, z)\) are determined using the following transformations from spherical coordinates:
-- \(x = r \sin(\phi) \cos(\theta)\)
-- \(y = r \sin(\phi) \sin(\theta)\)
-- \(z = r \cos(\phi)\)
+The coordinates of each viewpoint (x, y, z) are determined using the following transformations from spherical coordinates:
+- x = r sin(Φ) cos(Θ)
+- y = r sin(Φ) sin(Θ)
+- z = r cos(Φ)
 
-where \(r\) is the radius (distance from the cube center to the viewpoint), \(\phi\) (phi) is the polar angle, and \(\theta\) (theta) is the azimuthal angle.
+where r is the radius (distance from the cube center to the viewpoint), Φ (phi) is the polar angle, and Θ (theta) is the azimuthal angle.
+
+![image](https://github.com/keycube/k3-ssa/assets/98585391/401ab835-2c45-4321-b924-82cf90dd854d)
 
 #### 2. Outside Angle Calculation
 
 For each face of the keycube, we calculated the outside angle of the observer’s line of sight. The visibility of a face depends on the angle between the observer's direction and the normal vector of the face. If the dot product of these vectors is negative, the face is considered visible.
 
-The outside angle \(\theta_o\) can be determined using the formula:
-\[ \theta_o = 180^\circ - \theta_i \]
+The outside angle Θ<sub>o</sub> can be determined using the formula:
+Θ<sub>o</sub> = 180° - Θ<sub>i</sub>
 
-where \(\theta_i\) is the incidence angle calculated using:
-\[ \cos(\theta_i) = \frac{\vec{V} \cdot \vec{N}}{|\vec{V}| |\vec{N}|} \]
+where Θ<sub>i</sub> is the incidence angle calculated using:
+cos(Θ<sub>i</sub>) = V⃗·N⃗ ⁄ |V⃗||N⃗|
 
-where \(\vec{V}\) is the vector from the viewpoint to the face center, and \(\vec{N}\) is the normal vector of the face. If \(\cos(\theta_i) < 0\), the face is visible to the observer, and \(\theta_o\) is calculated accordingly.
+where V⃗ is the vector from the viewpoint to the face center, and N⃗ is the normal vector of the face. If cos(Θ<sub>i</sub>) < 0, the face is visible to the observer, and Θ<sub>o</sub> is calculated accordingly.
+
+<img alt="aoi" src="https://github.com/keycube/k3-ssa/assets/98585391/8e87cc72-43ac-4bb2-8938-38dc53f5bab5">
 
 #### 3. Visibility and Surface Area Calculation
 
-Once the visibility of each face is established, the visible surface area of each face can be calculated based on the outside angle. For a face that is visible, the visible surface area \(A_v\) is:
-\[ A_v = A \cos(\theta_i) \]
-where \(A\) is the total area of the face.
+Once the visibility of each face is established, the visible surface area of each face can be calculated based on the outside angle. For a face that is visible, the visible surface area A<sub>v</sub> is:
+A<sub>v</sub> = A cos(Θ<sub>i</sub>)
+where A is the total area of the face.
 
 #### 4. Visibility Index Calculation
 
@@ -52,14 +56,14 @@ The steps to calculate the visibility index are as follows:
 2. **Visibility Index Calculation:**
    - Calculate the visibility index as a weighted sum of the normalised total visible surface area and the normalised number of visible faces.
 
-Mathematically, the visibility index \(V\) can be expressed as:
-\[ V = w_1 \left(\frac{A_v}{A_{v_{\text{max}}}}\right) + w_2 \left(\frac{N_v}{6}\right) \]
+Mathematically, the visibility index V can be expressed as:
+V = w<sub>1</sub> (A<sub>v</sub> ⁄ A<sub>v<sub>max</sub></sub>) + w<sub>2</sub> (N<sub>v</sub> ⁄ 6)
 
 where:
-- \(A_v\) is the total visible surface area from the viewpoint.
-- \(A_{v_{\text{max}}}}\) is the maximum total visible surface area observed.
-- \(N_v\) is the number of visible faces from the viewpoint.
-- \(w_1\) and \(w_2\) are the weights assigned to the normalised total visible surface area and the normalised number of visible faces, respectively.
+- A<sub>v</sub> is the total visible surface area from the viewpoint.
+- A<sub>v<sub>max</sub></sub> is the maximum total visible surface area observed.
+- N<sub>v</sub> is the number of visible faces from the viewpoint.
+- w<sub>1</sub> and w<sub>2</sub> are the weights assigned to the normalised total visible surface area and the normalised number of visible faces, respectively.
 
 #### 5. Simulation and Data Collection
 
@@ -103,6 +107,14 @@ To further enhance the understandability of the study, we included both 2D polar
 - **Polar Representation:** This visualisation shows the distribution of visibility index values around the keycube in a 2D plane, providing a clear overview of high-risk zones.
 - **3D Graphical Representation:** This visualisation displays the keycube in a 3D space with color-coded visibility index values, offering an intuitive understanding of how the keycube's exposure changes with observer positions.
 
+![image](https://github.com/keycube/k3-ssa/assets/98585391/d607d737-02ce-4ed4-9654-f6f75b398f81)
+
 ### Conclusion
 
 Interpreting these results, we aim to assign individual values to each zone around the keycube based on their visibility score and visibility index. This crucial step will help us reach a sensible conclusion related to the usability of the keycube in real-life scenarios and common environments under high risk of SSA. By analysing these values and visualisations, we can determine the most secure orientations and configurations for the keycube, optimising its design for enhanced protection against shoulder surfing attacks.
+
+<img alt="results-table" src="https://github.com/keycube/k3-ssa/assets/98585391/1717d8fb-774d-4fa7-8cf2-a4f5bd056807">
+
+### References
+
+1. [Angle of Incidence (AOI) - MeetOptics](https://www.meetoptics.com/academy/angle-of-incidence#how-are-the-angle-of-incidence-reflection-and-refraction-related)
