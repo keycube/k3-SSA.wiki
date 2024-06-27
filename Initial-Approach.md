@@ -56,7 +56,7 @@ The keycube features a unique character layout. This originality, combined with 
 Natural language, the way humans communicate, follows specific linguistic rules such as syntax (sentence structure), semantics (meaning), and pragmatics (contextual use). When creating passwords, these rules can inadvertently make certain combinations more predictable. For instance, common phrases or easily guessable patterns (like "password123") are vulnerable. Therefore, understanding and manipulating these linguistic rules can help in developing more secure passwords that are less likely to be deduced from partial observations.
 
 #### 3.2 Password Robustness through Partial Recognition
-To test password robustness, the study will utilize techniques from linguistic analysis and natural language processing (NLP). Key techniques include:
+To test password robustness, the study will utilise techniques from linguistic analysis and natural language processing (NLP). Key techniques include:
 
 - **Tokenisation:** This process divides text into individual units such as words or characters, which can then be analysed separately. In the context of SSA, tokenisation helps in examining how partial visibility of input can still lead to recognition of certain patterns or words.
   
