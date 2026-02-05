@@ -10,7 +10,7 @@ This research project aims to study the advantages and disadvantages of the Keyc
 - Write a test version “v0” of the scenario to be reviewed on Friday
 
 **Deliverables:**
-- This schedule :)
+- This schedule :D
 - Wiki page dedicated to the v0 project scenario
 
 ## 2. Week of 02/02 to 02/06
