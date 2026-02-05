@@ -1,4 +1,4 @@
-# Project Schedule
+# Project Calendar
 
 # Project Objectives
 This research project aims to study the advantages and disadvantages of the Keycube in mitigating Shoulder Surfing Attacks (SSAs).
