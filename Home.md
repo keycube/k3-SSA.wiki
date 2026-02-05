@@ -1,5 +1,8 @@
 Welcome to the k3-ssa wiki!
 
+The first part of this wiki consists of the work of S. Bertrand.
+The second part consists of S. Allizard's work.
+
 You can find additional information on this topic using the following links:
 
 - [Shoulder Surfing - Wikipedia](https://en.wikipedia.org/wiki/Shoulder_surfing_(computer_security))
