@@ -1,3 +1,15 @@
+### Experimental Approach
+
+Shoulder Surfing Attacks (SSA), where attackers discreetly observe keystrokes to obtain sensitive information such as passwords or authentication codes, pose a growing threat to data security in various environments, including professional, financial, and personal settings.
+
+The keycube is a keyboard that takes a cubic shape. It is designed to offer an alternative and potentially more secure method of data entry against SSA. Its three-dimensional design and unique key layout can make it more difficult for an attacker to observe and memorise keystrokes. In a context where data security and the protection of sensitive information are paramount, it is crucial to evaluate the practical implications of this new technology.
+
+This research project aims to address this issue by assessing the effectiveness of the keycube in preventing SSA. By empirically analysing typing performance and observing user behavior, we seek to determine whether using the keycube can reduce the risk of SSA compared to a standard 2D keyboard. The results of this study will provide a better understanding of the advantages and limitations of this technology in terms of data security and will provide tangible data to inform future decisions regarding its adoption and integration into environments sensitive to security concerns.
+
+### Participant Recruitment
+
+Participant recruitment is a crucial step in the research project, aiming to ensure a diverse and meaningful representation of potential keycube users. We have defined specific criteria for participant selection to maximise the relevance and reliability of the results obtained.
+
 #### Selection Criteria
 
 ##### Inclusion Criteria
