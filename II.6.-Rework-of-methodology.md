@@ -17,7 +17,7 @@ Participant recruitment is a crucial step in the research project, aiming to ens
 Participants must meet the following inclusion criteria:
 
 1. **Age:** Be an adult, i.e., 18 years or older.
-2. **Cognitive Ability:** Be capable of understanding and following the instructions given for the study. Thorough explanations may be given if asked, but no medical and/or mental condition should prevent the understanding and/or the execution of the instructions.
+2. **Cognitive and/or Motor Ability:** Be capable of understanding and following the instructions given for the study. Thorough explanations may be given if asked, but no medical and/or mental condition should prevent the understanding and/or the execution of the instructions.
 3. **Language and Keyboard's locale:** Be able to understand and to type in English on a Canadian QWERTY keyboard.
 4. **Informed Consent:** Be able to give informed consent to participate in the study.
 
@@ -26,7 +26,7 @@ Participants must meet the following inclusion criteria:
 Participants will be excluded from the study if they meet any of the following criteria:
 
 1. **Age:** Be a minor, i.e., under 18 years old.
-2. **Cognitive and Motor Ability:** Have comprehension or communication difficulties and/or medical conditions that could compromise participation in the study such as but not limited to schizophrenia, BPD or the loss of (at least) a finger.
+2. **Cognitive and/or Motor Ability:** Have comprehension or communication difficulties and/or medical conditions that could compromise participation in the study such as but not limited to schizophrenia, BPD or the loss of (at least) a finger.
 3. **Language and Keyboard's locale:** Be unable to understand and/or to type in the English language with a Canadian QWERTY keyboard.
 4. **Informed Consent:** Be unable to give informed consent to participate in the study.
 
@@ -64,7 +64,7 @@ In both scenarios, cameras will be positioned at multiple strategic locations in
 - low right - at keyboard's/phone's height
 - back left - at a height of 5’ , symmetrical with near right with keyboard as point of symmetry
 
-Here are more instructions regarding angles and placement:
+Here are more instructions regarding general angles and placement:
 - two far cameras and near cameras from the same side are placed 2.5’ apart
 - far cameras are placed directly above near ones
 - they are all angled directly facing the hands/phone
@@ -74,7 +74,7 @@ Here are more instructions regarding angles and placement:
 Each participant will be guided through several steps during the experiment, with clear instructions on the tasks to be completed and the equipment to be used.
 
 1. **Welcome and Preparation:** Upon arrival, participants will be welcomed and given a brief introduction to the experiment's procedure. They will be informed about the study's objectives and safety guidelines.
-2. **Survey:** Participants will fill out a survey where they will indicate informations about themselves such as gender *(if deemed useful)*, age, eyesight, and skill in regard to typing on phones and computer keyboards.
+2. **Survey:** Participants will fill out a survey where they will indicate information about themselves such as gender *(if deemed useful)*, age, eyesight, and skill in regard to typing on phones and computer keyboards.
 3. **Equipment Assignment:** Each participant will be assigned a specific workstation equipped with either a computer keyboard, a phone or a keycube, based on the planned experimental sequence.
 4. **Typing Tasks:** Participants will be asked to perform the designated tasks on the assigned equipment. They will be provided with a series of pre-defined texts to use. These texts will be designed to simulate realistic usage scenarios, such as entering passwords, typing emails etc. Each participant will complete the tasks following the given instructions.
 5. **Data Recording:** While participants perform the typing tasks, we will record relevant data, such as pressed inputs (letters, backspace...), time of each input and will then be analyzed to give us the number of typing errors, time and speed (WPM). Additionally, cameras positioned in the room will capture various perspectives and viewing angles, allowing comprehensive monitoring of the experiment and later analyses.
@@ -82,13 +82,13 @@ Each participant will be guided through several steps during the experiment, wit
 
 ### Data Analysis
 
-Once all data is collected during the experiment, a thorough statistical analysis will be performed to evaluate typing performance on the different types of keyboards (computer keybord, phone and keycube) and to compare the effectiveness of the keycube in preventing Shoulder Surfing Attacks (SSA).
+Once all data is collected during the experiment, a thorough statistical analysis will be performed to evaluate typing performance on the different types of keyboards (computer keyboard, phone and keycube) and to compare the effectiveness of the keycube in preventing Shoulder Surfing Attacks (SSA).
 
 #### Typing Performance Evaluation
 
 The recorded data during the experiment will be analysed to evaluate typing performance on each type of keyboard.
 
-- **Typing Time:** The time required to complete each typing task will be recorded and compared between the computer keybord, phone and keycube.
+- **Typing Time:** The time required to complete each typing task will be recorded and compared between the computer keyboard, phone and keycube.
 - **Number of Errors:** The number of typing errors will be counted for each participant on each type of keyboard.
 - **Typing Speed:** Typing speed, measured in words per minute (WPM), will be calculated for each participant on each type of keyboard.
 <!---
@@ -105,6 +105,11 @@ In addition to typing performance, the data will be analysed to evaluate the eff
 
 The collected data will be subjected to appropriate statistical analyses, such as t-tests, analysis of variance (ANOVA), and non-parametric tests, depending on the data distribution and the study's specific objectives. The results will be interpreted to determine significant differences in typing performance between the two types of keyboards and to evaluate the effectiveness of the keycube in preventing SSA.
 Videos from all angles are going to be seen by researchers in order to try to recover the strings participants will have typed.
+
+#### SSA Prevention Evaluation
+Previously collected data will be analysed to evaluate the effectiveness of the keycube in preventing SSA.
+- **Observations and Calculations:** Observations will focus on predefined indicators to determine the participant's protection rate against SSA.
+- **Video Analysis:** Video recordings of the experimental sessions will be thoroughly analysed to identify any situations where the keycube provided additional protection against SSA.
 
 #### Interpretation of Results
 
