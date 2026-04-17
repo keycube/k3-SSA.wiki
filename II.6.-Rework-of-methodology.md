@@ -2,13 +2,13 @@
 
 Shoulder Surfing Attacks (SSA), where attackers discreetly observe keystrokes to obtain sensitive information such as passwords or authentication codes, pose a growing threat to data security in various environments, including professional, financial, and personal settings.
 
-The keycube is a keyboard that takes a cubic shape. It is designed to offer an alternative and potentially more secure method of data entry against SSA. Its three-dimensional design and unique key layout can make it more difficult for an attacker to observe and memorise keystrokes. In a context where data security and the protection of sensitive information are paramount, it is crucial to evaluate the practical implications of this new technology.
+The keycube is a keyboard that takes a cubic shape. It is designed to offer an alternative and potentially more secure method of data entry against SSA. Its three-dimensional design and unique key layout can make it more difficult for an attacker to observe and memorize keystrokes. In a context where data security and the protection of sensitive information are paramount, it is crucial to evaluate the practical implications of this new technology.
 
-This research project aims to address this issue by assessing the effectiveness of the keycube in preventing SSA. By empirically analysing typing performance and observing user behavior, we seek to determine whether using the keycube can reduce the risk of SSA compared to a standard computer keyboard and to a phone keyboard. The results of this study will provide a better understanding of the advantages and limitations of this technology in terms of data security and will provide tangible data to inform future decisions regarding its adoption and integration into environments sensitive to security concerns.
+This research project aims to address this issue by assessing the effectiveness of the keycube in preventing SSA. By empirically analyzing typing performance and observing user behavior, we seek to determine whether using the keycube can reduce the risk of SSA compared to a standard computer keyboard and to a phone keyboard. The results of this study will provide a better understanding of the advantages and limitations of this technology in terms of data security and will provide tangible data to inform future decisions regarding its adoption and integration into environments sensitive to security concerns.
 
 ### Participant Recruitment
 
-Participant recruitment is a crucial step in the research project, aiming to ensure a diverse and meaningful representation of potential keycube users. We have defined specific criteria for participant selection to maximise the relevance and reliability of the results obtained.
+Participant recruitment is a crucial step in the research project, aiming to ensure a diverse and meaningful representation of potential keycube users. We have defined specific criteria for participant selection to maximize the relevance and reliability of the results obtained.
 
 #### Selection Criteria
 
@@ -49,8 +49,8 @@ The experimental environment will be configured to simulate realistic scenarios 
 
 In this scenario, we will simulate a banking environment where a bank employee performs sensitive - or not - computer tasks on a laptop on a train.
 
-- **Setup:** The setup will be comprized of laptop equipped with a standard 2D keyboard and a mouse, or with a keycube and a mouse, or a smartphone.
-- **Simulated Tasks:** The participant will be asked to perform common tasks performed by a bank employee, such as entering critical passwords and writing reports. These tasks will involve intensive keyboard use to enter sensitive information.
+- **Setup:** The setup will be comprised of laptop equipped with a standard 2D keyboard and a mouse, or with a keycube and a mouse, or a smartphone.
+- **Simulated Tasks:** The participant will be asked to perform common tasks performed by a bank employee, such as entering critical passwords and writing meaningful sentences. These tasks will involve intensive keyboard use to enter sensitive information.
 - **Experimentation:** The participant will perform the tasks on only one type of keyboard. During each session, we will closely observe the participant's behavior, and cameras will also record the entire experience for later analysis.
 
 #### Camera Placement
@@ -78,7 +78,7 @@ Each participant will be guided through several steps during the experiment, wit
 3. **Equipment Assignment:** Each participant will be assigned a specific workstation equipped with either a computer keyboard, a phone or a keycube, based on the planned experimental sequence.
 4. **Typing Tasks:** Participants will be asked to perform the designated tasks on the assigned equipment. They will be provided with a series of pre-defined texts to use. These texts will be designed to simulate realistic usage scenarios, such as entering passwords, typing emails etc. Each participant will complete the tasks following the given instructions.
 5. **Data Recording:** While participants perform the typing tasks, we will record relevant data, such as pressed inputs (letters, backspace...), time of each input and will then be analyzed to give us the number of typing errors, time and speed (WPM). Additionally, cameras positioned in the room will capture various perspectives and viewing angles, allowing comprehensive monitoring of the experiment and later analyses.
-6. **Debriefing and End of Experiment:** At the end of the experiment, participants will be invited to share their impressions and feedback with the researchers. An informal debriefing session will be organised to gather participants' reactions and address any questions or concerns.
+6. **Debriefing and End of Experiment:** At the end of the experiment, participants will be invited to share their impressions and feedback with the researchers. An informal debriefing session will be organized to gather participants' reactions and address any questions or concerns.
 
 ### Data Analysis
 
@@ -86,7 +86,7 @@ Once all data is collected during the experiment, a thorough statistical analysi
 
 #### Typing Performance Evaluation
 
-The recorded data during the experiment will be analysed to evaluate typing performance on each type of keyboard.
+The recorded data during the experiment will be analyzed to evaluate typing performance on each type of keyboard.
 
 - **Typing Time:** The time required to complete each typing task will be recorded and compared between the computer keyboard, phone and keycube.
 - **Number of Errors:** The number of typing errors will be counted for each participant on each type of keyboard.
@@ -94,11 +94,11 @@ The recorded data during the experiment will be analysed to evaluate typing perf
 <!---
 #### SSA Prevention Evaluation
 
-In addition to typing performance, the data will be analysed to evaluate the effectiveness of the keycube in preventing SSA.
+In addition to typing performance, the data will be analyzed to evaluate the effectiveness of the keycube in preventing SSA.
 
 - **Observations and Calculations:** Observations will focus on predefined indicators to determine the participant's protection rate against SSA.
     - "Predetermined factors" being our ability to recognize what participants have typed based on the videos we took of them. It is important to remember that our study is meant to measure the impact of a three-dimensional keyboard, and as such it is interesting to try to deduce the characters typed from a pseudo-exhaustive amount of angles of view.
-- **Video Analysis:** Video recordings of the experimental sessions will be thoroughly analysed to identify any situations where the keycube provided additional protection against SSA.
+- **Video Analysis:** Video recordings of the experimental sessions will be thoroughly analyzed to identify any situations where the keycube provided additional protection against SSA.
     - Need to discuss what difference she meant when she made two different categories in this section
 --->
 #### Statistical Analysis
@@ -107,9 +107,9 @@ The collected data will be subjected to appropriate statistical analyses, such a
 Videos from all angles are going to be seen by researchers in order to try to recover the strings participants will have typed.
 
 #### SSA Prevention Evaluation
-Previously collected data will be analysed to evaluate the effectiveness of the keycube in preventing SSA.
+Previously collected data will be analyzed to evaluate the effectiveness of the keycube in preventing SSA.
 - **Observations and Calculations:** Observations will focus on predefined indicators to determine the participant's protection rate against SSA.
-- **Video Analysis:** Video recordings of the experimental sessions will be thoroughly analysed to identify any situations where the keycube provided additional protection against SSA.
+- **Video Analysis:** Video recordings of the experimental sessions will be thoroughly analyzed to identify any situations where the keycube provided additional protection against SSA.
 
 #### Interpretation of Results
 
@@ -117,7 +117,7 @@ The results of the data analysis will be interpreted to provide meaningful concl
 
 ### Present known limitations
 
-- **Expertise on keycube:** We know that most people nowadays are are familiar with computer and/or phone keyboards. The keycube being an experimental device, we also know that little to no people are familiar with three-dimensional typing devices. This ultimately will cause the typing speed to be significantly lower and the error rate to be particularly high, but we will take that into account when interpreting the results.
+- **Expertise on keycube:** We know that most people nowadays are familiar with computer and/or phone keyboards. The keycube being an experimental device, we also know that little to no people are familiar with three-dimensional typing devices. This ultimately will cause the typing speed to be significantly lower and the error rate to be particularly high, but we will take that into account when interpreting the results.
 
 - **Analysis and Recovery:** Us, researchers, being the ones who created the strings that the participants will have to type, will probably subconsciously know them all by the end of the analysis and it could greatly facilitate the finding of the strings by viewing the videos.  
 A random system using regular expressions (regex) could be found to generate random passwords meeting our requirements by being the same complexity for all participants, while being unknown to us.  
