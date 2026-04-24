@@ -1,7 +1,7 @@
 Welcome to the k3-ssa wiki!
 
 The first part of this wiki consists of the work of S. Bertrand.
-The second part consists of S. Allizard's work.
+The second part consists of Samuel A.'s work.
 
 You can find additional information on this topic using the following links:
 
